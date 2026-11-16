@@ -1,0 +1,15 @@
+**AppDeb guide**
+
+- [Start here](Home)
+- [Installation](Installation)
+- [First launch](First-Launch)
+- [Installing apps](Installing-Apps)
+- [Managing apps](Managing-Apps)
+- [Package managers](Package-Managers)
+- [Switching package manager](Switching-Package-Manager)
+- [Fixing icons](Fixing-Icons)
+- [System and resources](System-and-Resources)
+- [Languages](Languages)
+- [Command line](Command-Line)
+- [Troubleshooting](Troubleshooting)
+- [FAQ and glossary](FAQ-and-Glossary)
